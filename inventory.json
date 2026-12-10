@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Hyundai",
-  "generated_at": "2026-12-10T04:43:24",
-  "vehicle_count": 497,
+  "generated_at": "2026-12-10T04:48:40",
+  "vehicle_count": 493,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -4291,17 +4291,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Elantra Preferredin British Columbia",
-      "vin": "KMHLM4DGXTU132031",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/85ccdee5bab8.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 29149.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Hyundai Elantra N Line Ultimatein British Columbia",
       "vin": "KMHLR4DFXTU273898",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/6f44296e3f29.html",
@@ -4310,17 +4299,6 @@
       "model": "Elantra",
       "condition": "new",
       "price": 34499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Elantra Luxuryin British Columbia",
-      "vin": "KMHLN4DGXTU277955",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/9b64686c3bf0.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 31649.0,
       "price_currency": "CAD"
     },
     {
@@ -4336,8 +4314,8 @@
     },
     {
       "name": "New 2026 Hyundai Elantra Hybrid Luxuryin British Columbia",
-      "vin": "KMHLN4DJ4TU225765",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/896183ad61fb.html",
+      "vin": "KMHLN4DJ8TU226241",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/dfb43787af70.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
@@ -4358,35 +4336,13 @@
     },
     {
       "name": "New 2026 Hyundai Elantra Hybrid Luxuryin British Columbia",
-      "vin": "KMHLN4DJ1TU227599",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/c8fc7a208301.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "new",
-      "price": 33899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Elantra Hybrid Luxuryin British Columbia",
-      "vin": "KMHLN4DJXTU227570",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/c4b3fea19ae4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "new",
-      "price": 33899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Elantra Hybrid Luxuryin British Columbia",
       "vin": "KMHLN4DJ8TU227597",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/5bb3190b53e9.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
       "condition": "new",
-      "price": 33899.0,
+      "price": 34249.0,
       "price_currency": "CAD"
     },
     {
@@ -4398,17 +4354,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 35999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Kona Preferredin British Columbia",
-      "vin": "KM8HCCAB5TU387021",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/6c21390778aa.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 36249.0,
       "price_currency": "CAD"
     },
     {
@@ -4475,17 +4420,6 @@
       "model": "Venue",
       "condition": "new",
       "price": 24549.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Venue Ultimatein British Columbia",
-      "vin": "KMHRC8A3XTU501833",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/072212a3eca3.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 28799.0,
       "price_currency": "CAD"
     },
     {
@@ -4610,14 +4544,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Hyundai Kona Essentialin British Columbia",
-      "vin": "KM8HACABXVU514922",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/5e8afc558c4d.html",
+      "name": "New 2027 Hyundai Kona Preferredin British Columbia",
+      "vin": "KM8HCCAB5VU522002",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/ebf4f6607963.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 31649.0,
+      "price": 36949.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Kona Preferredin British Columbia",
+      "vin": "KM8HCCAB3VU522449",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/e797d55ce296.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 36949.0,
       "price_currency": "CAD"
     },
     {
@@ -4629,6 +4574,17 @@
       "model": "Kona",
       "condition": "new",
       "price": 31999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Kona Preferredin British Columbia",
+      "vin": "KM8HCCAB2VU532650",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/925180d34bc8.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 36949.0,
       "price_currency": "CAD"
     },
     {
@@ -4684,6 +4640,17 @@
       "model": "Kona",
       "condition": "new",
       "price": 34499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Kona Preferredin British Columbia",
+      "vin": "KM8HCCABXVU532671",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/644783a0b948.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 36949.0,
       "price_currency": "CAD"
     },
     {
@@ -4750,17 +4717,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 29649.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Hyundai Kona Preferredin British Columbia",
-      "vin": "KM8HCCAB0VU537636",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/new/686d8c1cce3c.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 36599.0,
       "price_currency": "CAD"
     },
     {
