@@ -1,18 +1,10 @@
 {
   "dealership": "Maple Ridge Hyundai",
-  "generated_at": "2026-12-10T04:48:40",
-  "vehicle_count": 493,
+  "generated_at": "2026-12-11T01:36:52",
+  "vehicle_count": 496,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Chevrolet Silverado 3500 2004 for salein British Columbia",
-      "vin": "1GCHK332X4F258699",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/be8afd4da11b.html",
-      "condition": "used",
-      "price": 25904.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Kia Rondo 2007 for salein British Columbia",
       "vin": "KNAFG525177099308",
@@ -27,6 +19,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/a56b221a6a00.html",
       "condition": "used",
       "price": 15797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Mustang 2012 for salein British Columbia",
+      "vin": "1ZVBP8AM9C5217295",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/965ca149fc48.html",
+      "condition": "used",
+      "price": 20904.0,
       "price_currency": "CAD"
     },
     {
@@ -195,6 +195,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/c564f8ae06e0.html",
       "condition": "used",
       "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q7 2018 for salein British Columbia",
+      "vin": "WA1VAAF73JD031602",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/aab47128126e.html",
+      "condition": "used",
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -380,14 +388,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-5 2019 for salein British Columbia",
-      "vin": "JM3KFBCM5K0670171",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/3bd2b6040526.html",
-      "condition": "used",
-      "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mitsubishi Eclipse Cross 2019 for salein British Columbia",
       "vin": "JA4AT3AA4KZ603837",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/2b6a11d4f1cf.html",
@@ -497,6 +497,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/1a22ffc71992.html",
       "condition": "used",
       "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota 4Runner 2020 for salein British Columbia",
+      "vin": "JTEBU5JR2L5824947",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/0ba4cf21c21c.html",
+      "condition": "used",
+      "price": 51904.0,
       "price_currency": "CAD"
     },
     {
@@ -1276,6 +1284,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Soul 2024 for salein British Columbia",
+      "vin": "KNDJ33AU2R7906945",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/ea2133e2752e.html",
+      "condition": "used",
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sportage 2024 for salein British Columbia",
       "vin": "KNDPUCDFXR7240096",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/568cd8b98022.html",
@@ -1393,6 +1409,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/04cd57139a8a.html",
       "condition": "used",
       "price": 26797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Grand Highlander Hybrid 2024 for salein British Columbia",
+      "vin": "5TDACAB55RS000175",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/7f6a8af2a30d.html",
+      "condition": "used",
+      "price": 50904.0,
       "price_currency": "CAD"
     },
     {
@@ -1628,6 +1652,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson Hybrid 2025 for salein British Columbia",
+      "vin": "KM8JCDD15SU309959",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/fa3222f65165.html",
+      "condition": "used",
+      "price": 40904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Venue 2025 for salein British Columbia",
+      "vin": "KMHRC8A38SU352241",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/72fef85b2066.html",
+      "condition": "used",
+      "price": 20097.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Infiniti QX60 2025 for salein British Columbia",
       "vin": "5N1AL1HU4SC330892",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/9ba3c1870813.html",
@@ -1644,6 +1684,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Wrangler 4 Door 2025 for salein British Columbia",
+      "vin": "1C4PJXEN7SW624533",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/4e61c6fc064b.html",
+      "condition": "used",
+      "price": 48904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Seltos 2025 for salein British Columbia",
+      "vin": "KNDEUCAA6S7730489",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/c7a0995d85b1.html",
+      "condition": "used",
+      "price": 27404.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sorento 2025 for salein British Columbia",
       "vin": "5XYRGDJC6SG358381",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/a8c88767d9a0.html",
@@ -1652,11 +1708,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Sportage 2025 for salein British Columbia",
+      "vin": "KNDPUCDF4S7395958",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/941e00eaf57b.html",
+      "condition": "used",
+      "price": 30404.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-30 2025 for salein British Columbia",
       "vin": "3MVDMBDM2SM816589",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/e72e60eda082.html",
       "condition": "used",
       "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2025 for salein British Columbia",
+      "vin": "JM3KFBCL8S0760339",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/71591ea8823a.html",
+      "condition": "used",
+      "price": 31904.0,
       "price_currency": "CAD"
     },
     {
@@ -1676,6 +1748,38 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Kicks 2025 for salein British Columbia",
+      "vin": "3N8AP6CB6SL416192",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/5e81318eef20.html",
+      "condition": "used",
+      "price": 27404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks Play 2025 for salein British Columbia",
+      "vin": "3N1CP5CV5SL476217",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/883dcb280f07.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2025 for salein British Columbia",
+      "vin": "JN8BT3AB9SW431619",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/5e98a19fd5a6.html",
+      "condition": "used",
+      "price": 26404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Sentra 2025 for salein British Columbia",
+      "vin": "3N1AB8CV1SY210591",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/6dae7ffd93eb.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Versa 2025 for salein British Columbia",
       "vin": "3N1CN8EV4SL863720",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/3684ededa3f9.html",
@@ -1692,11 +1796,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 1500 2025 for salein British Columbia",
+      "vin": "1C6SRFFP0SN514658",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/de19e5ebcdcc.html",
+      "condition": "used",
+      "price": 49904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Subaru Crosstrek 2025 for salein British Columbia",
       "vin": "JF2GUHFC3S8342194",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/96d390db1007.html",
       "condition": "used",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2025 for salein British Columbia",
+      "vin": "JF2SKEHC5SH406974",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/7e3d39640dde.html",
+      "condition": "used",
+      "price": 42904.0,
       "price_currency": "CAD"
     },
     {
@@ -1740,11 +1860,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Taos 2025 for salein British Columbia",
+      "vin": "3VVUC7B27SM050413",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/436fddf6fb09.html",
+      "condition": "used",
+      "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Equinox 2026 for salein British Columbia",
       "vin": "3GNAXPEG5TL375606",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/240d3d0d4cc3.html",
       "condition": "used",
       "price": 32904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2026 for salein British Columbia",
+      "vin": "2GCUKDED7T1128016",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/250a1c86dc19.html",
+      "condition": "used",
+      "price": 48404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet TrailBlazer 2026 for salein British Columbia",
+      "vin": "KL79MRSL7TB122125",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/e0564aff1dcf.html",
+      "condition": "used",
+      "price": 28904.0,
       "price_currency": "CAD"
     },
     {
@@ -3950,28 +4094,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Tucson Hybrid ",
-      "vin": "KM8JCDD11SU320571",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/fa3222f65165.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "used",
-      "price": 42904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Venue ",
-      "vin": "KMHRC8A38SU369492",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/72fef85b2066.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 21904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Jeep Compass ",
       "vin": "3C4NJDBN2ST625850",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/37e70d047583.html",
@@ -3980,50 +4102,6 @@
       "model": "Compass",
       "condition": "used",
       "price": 31904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Jeep Wrangler 4 Door ",
-      "vin": "1C4PJXEN4SW565800",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/4e61c6fc064b.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 54904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Seltos ",
-      "vin": "KNDEUCAA6S7730489",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/c7a0995d85b1.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 29904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Sportage ",
-      "vin": "KNDPUCDF3S7414046",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/941e00eaf57b.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 33904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-5 ",
-      "vin": "JM3KFBCL8S0609503",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/71591ea8823a.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 32797.0,
       "price_currency": "CAD"
     },
     {
@@ -4049,72 +4127,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks ",
-      "vin": "3N8AP6DD9SL422925",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/5e81318eef20.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play ",
-      "vin": "3N1CP5CV5SL487539",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/883dcb280f07.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue ",
-      "vin": "JN8BT3BB7SW159618",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/5e98a19fd5a6.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 28404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Sentra ",
-      "vin": "3N1AB8CV1SY210591",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/6dae7ffd93eb.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 RAM 1500 ",
-      "vin": "1C6SRFVP3SN701037",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/de19e5ebcdcc.html",
-      "year": 2025,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 66904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Subaru Forester ",
-      "vin": "JF2SKEHC5SH406974",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/7e3d39640dde.html",
-      "year": 2025,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 47904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Subaru Outback ",
       "vin": "4S4BTHTD6S3118595",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/bde9ba999dd8.html",
@@ -4137,17 +4149,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Taos ",
-      "vin": "3VVUC7B29SM032642",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/436fddf6fb09.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 28404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Audi A3 ",
       "vin": "WAUGUCGYXTA026407",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/d5372072240d.html",
@@ -4156,28 +4157,6 @@
       "model": "A3",
       "condition": "used",
       "price": 37904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 ",
-      "vin": "2GCUKDED7T1128016",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/250a1c86dc19.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 54397.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet TrailBlazer ",
-      "vin": "KL79MRSL7TB122125",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-hyundai-mirror/used/e0564aff1dcf.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "TrailBlazer",
-      "condition": "used",
-      "price": 30904.0,
       "price_currency": "CAD"
     },
     {
